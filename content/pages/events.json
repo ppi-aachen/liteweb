@@ -349,6 +349,39 @@
           "date": "22 Agustus 2026",
           "image": "/images/events/1000226033.jpg",
           "time": "11:30 - 20:00"
+        },
+        {
+          "type": "Event",
+          "title": "Next Chapter: Aachen Welcoming Party",
+          "date": "18 Oktober 2026",
+          "time": "14:00-21:00",
+          "location": "Humboldt-Haus, Aachen",
+          "longDescription": "Every new beginning starts with a story… \nAnd yours begins here in Aachen! 📖 ✨\n\nHalo, para mahasiswa baru di Aachen! 👋🏻 Siap memulai chapter baru, menemukan teman-teman baru, dan menciptakan cerita seru selama kuliah di Jerman? Yuk, mulai perjalanan kalian bareng PPI Aachen di Next Chapter: Aachen! 🎉\n\nMulai dari fun games dan berbagai aktivitas seru khusus buat para Ersti, sampai sharing session dan karaoke bareng yang terbuka untuk umum. Siapa tahu pulang-pulang udah punya teman baru buat kuliah, belajar bareng, atau sekadar cari makan Indonesia di Aachen. \n\n📅 Minggu, 18 Oktober 2026\n📍 Humboldt-Haus, Pontstraße 41, 52062 Aachen\n\n🎮 Fun Games & Ersti Activities: 14:00–19:30 (Erstis only)\n🎤 Sharing & Karaoke Session: 19:30–21:00 (Open to public)\n\n📝 Jangan lupa daftar, ya! Geser sampai slide terakhir dan scan QR code untuk registrasi. 📲✨\n\n🍗 Psst... jangan lupa juga pre-order Ayam Geprek dari Geprek Semarangan Aachen biar makin lengkap seru-seruannya! 🌶️🔥\n\nSampai ketemu di sana, gais! Yuk, mulai perjalanan baru di Aachen dengan teman-teman baru! 🫂💙",
+          "description": "Halo, para mahasiswa baru di Aachen! 👋🏻 Siap memulai chapter baru, menemukan teman-teman baru, dan menciptakan cerita seru selama kuliah di Jerman? Yuk, mulai perjalanan kalian bareng PPI Aachen di Next Chapter: Aachen! 🎉",
+          "image": "/images/events/image-48277.jpg"
+        },
+        {
+          "longDescription": "A seemingly normal night takes a turn.. ⏳\nthe lights flicker. the clock keeps ticking. chills flow down your spine. just like someone.. or something is watching 👁️\n\n🕰️ Haunting Hours 🩸\n\n📅 Sunday, 01.11.2026\n\n📍18:00–21:00 | KHG Lounge\nPontstraße 72, 52062 Aachen\nLounge - Drinks, Games & Chilling 🍹\n\n📍 22:00 - End | Apollo Club\nPontstraße 141–149, 52062 Aachen\nHalloween Party 👻\n\n🎟️ Tickets\nErstis : 6€ (with Costume) | 8€ (no Costume)\nNon-Erstis : 7€ (with Costume) | 9€ (no Costume)\nAbend Kasse : 12€\n\nFill out the form below and get ready for a hauntingly good night!",
+          "linkText": "Register Now",
+          "time": "18:00 - End",
+          "date": "1 November 2026",
+          "location": "KHG Aachen and Apollo Club",
+          "title": "Haunting Hours (Halloween Party)",
+          "type": "Event",
+          "link": "bit.ly/HauntingHoursPPI",
+          "image": "/images/events/image-74018.jpg",
+          "description": "A seemingly normal night takes a turn.. ⏳the lights flicker. the clock keeps ticking. chills flow down your spine. just like someone.. or something is watching 👁️"
+        },
+        {
+          "longDescription": "AACHEN OPEN IS BACK 🔥\n\nThe SEA Games come around every year in Southeast Asia, so we thought, why should they have all the fun?\n\nThis December, we’re bringing some of that energy to Aachen. The court’s open to everyone. Are you readyyy?\n\nAACHEN OPEN: SEA Games\n05-06 DECEMBER 2026\n\nPs: can you spot all the easter eggs in our logo? 👀",
+          "linkText": "Aachen Open Website",
+          "date": "5-6 November 2026",
+          "location": "Berufskolleg Nord, Herzogenrath",
+          "title": "Aachen Hackenberg Open: SEA Games",
+          "type": "Event",
+          "link": "https://aachenopen.de",
+          "image": "/images/events/image-63115.jpg",
+          "description": "The SEA Games come around every year in Southeast Asia, so we thought, why should they have all the fun?"
         }
       ]
     }
